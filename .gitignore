@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.Holub/
+Holub/
+venv/
+env/
+
+# Local environment
+.env
+
+# Docker database/admin persistent data
+postgres_data/
+pgadmin_data/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
